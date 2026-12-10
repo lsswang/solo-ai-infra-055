@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spindle-resume"
+version = "0.1.0"
+description = "Loss-free resume for cotton-spinning breakage prediction, plus a spinner dispatch console"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[tool.setuptools]
+packages = ["spindle_resume"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
